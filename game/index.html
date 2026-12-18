@@ -35,15 +35,19 @@
   .hpwrap{flex:1}
   .hpbar{height:26px;background:#2b0d06;border:2px solid #000;border-radius:999px;overflow:hidden;box-shadow:inset 0 2px 6px #000}
   .hpfill{height:100%;background:linear-gradient(90deg,#37d67a,#a6e22e);transition:width .45s}
+  .hpfill.mid{background:linear-gradient(90deg,#ffb300,#ffee58)}
   .hpfill.low{background:linear-gradient(90deg,#e53935,#ff7043)}
+  .avatar{position:relative}
+  .mood{position:absolute;right:-9px;bottom:-7px;font-size:25px;background:#fff;border:2px solid #ffb340;border-radius:50%;width:34px;height:34px;display:grid;place-items:center}
+  .intent{margin-top:5px;display:inline-block;background:#4a0e0e;border:2px solid #ff5252;color:#ffcdd2;border-radius:999px;padding:2px 11px;font-size:14px;font-weight:900}
   .hpnum{font-size:40px;font-weight:900;color:#fff;text-shadow:0 3px 0 #000;line-height:1;min-width:150px;text-align:center}
   .hpnum small{font-size:19px;color:#ffcf87}
   .chips{display:flex;gap:7px;min-width:230px;flex-wrap:wrap}
   .chip{background:#000a;border:2px solid #ffb340;color:#ffe082;border-radius:999px;padding:3px 11px;font-weight:900;font-size:16px}
   .chip.blue{border-color:#4fc3f7;color:#b3e5fc}.chip.red{border-color:#ff5252;color:#ffcdd2}.chip.green{border-color:#69f0ae;color:#ccff90}
   .hand{display:flex;justify-content:center;gap:12px;position:relative;z-index:4}
-  #oppHand{height:128px;margin-top:7px}
-  #myHand{height:238px;margin-top:4px;align-items:flex-end}
+  #oppHand{height:118px;margin-top:5px}
+  #myHand{height:230px;margin-top:2px;align-items:flex-end}
   .card{position:relative;border-radius:16px;border:3px solid #fff8e1;color:#fff;overflow:hidden;flex:none;
     box-shadow:0 8px 16px rgba(0,0,0,.6),inset 0 0 0 3px rgba(0,0,0,.25);transition:transform .16s,box-shadow .16s;text-align:center}
   .card .cost{position:absolute;top:5px;left:5px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
@@ -55,16 +59,24 @@
   .card .ckey{position:absolute;bottom:4px;right:8px;font-size:12px;font-weight:900;background:#000a;border-radius:6px;padding:1px 6px}
   .big{width:168px;height:228px;cursor:pointer}
   .big .cname{font-size:20px;min-height:50px;padding-left:42px;padding-right:6px}.big .cicon{font-size:64px}.big .cdmg{font-size:44px}.big .ceff{font-size:15px;min-height:42px}
-  .small{width:112px;height:124px;opacity:.96}
+  .small{width:112px;height:116px;opacity:.96}
   .small .cost{width:30px;height:30px;font-size:19px}
   .small .cname{font-size:14px;padding-left:33px;padding-right:3px;min-height:36px}.small .cicon{font-size:38px}.small .cdmg{font-size:27px}.small .ceff{display:none}
+  .small .ctype{display:none} #titleCards .ctype{display:block;font-size:9.5px}
+  .card.cost1{border-color:#cfd8dc}.card.cost2{border-color:#ffd54f;box-shadow:0 8px 16px rgba(0,0,0,.6),0 0 0 2px #8a4b00,inset 0 0 0 3px rgba(0,0,0,.25)}
+  .card.cost3{border-color:#ea80fc;box-shadow:0 8px 16px rgba(0,0,0,.6),0 0 18px 3px rgba(213,0,249,.65),inset 0 0 0 3px rgba(0,0,0,.25)}
+  .card .ctype{position:absolute;bottom:4px;left:7px;font-size:11px;font-weight:900;letter-spacing:.6px;background:rgba(0,0,0,.66);border:1.5px solid #fff8;border-radius:999px;padding:2px 7px;z-index:2}
+  .big.playable{box-shadow:0 8px 16px rgba(0,0,0,.6),0 0 16px 3px rgba(105,240,174,.75)}
+  .big.comboReady{animation:combopulse .7s infinite alternate;border-color:#ffeb3b}
+  @keyframes combopulse{from{transform:translateY(-8px) scale(1.02);box-shadow:0 0 12px 3px rgba(255,110,0,.8)}to{transform:translateY(-20px) scale(1.07);box-shadow:0 0 34px 10px rgba(255,60,0,.95)}}
+  .comboTag{position:absolute;left:50%;bottom:34px;transform:translateX(-50%) rotate(-4deg);background:linear-gradient(#ffeb3b,#ff6d00);color:#4a0e00;font-weight:900;font-size:17px;border:2.5px solid #fff;border-radius:999px;padding:3px 12px;z-index:3;white-space:nowrap;box-shadow:0 4px 10px #000a}
   .big:hover{transform:translateY(-14px) scale(1.03)}
   .big.selected{transform:translateY(-26px) scale(1.06);box-shadow:0 0 0 4px #ffd75e,0 0 34px 8px rgba(255,205,60,.85),0 16px 22px #000a;z-index:5}
   .big.cant{filter:grayscale(.75) brightness(.62);cursor:not-allowed}
   .big.cant .cost{background:radial-gradient(circle,#ffcdd2,#e53935);color:#fff}
   .played{animation:playpop .45s}
   @keyframes playpop{0%{transform:scale(.6) rotate(-7deg)}60%{transform:scale(1.14) rotate(2deg)}100%{transform:scale(1)}}
-  #center{position:relative;z-index:4;display:flex;gap:14px;margin:6px 16px 0;height:146px}
+  #center{position:relative;z-index:4;display:flex;gap:14px;margin:5px 16px 0;height:134px}
   #arena{flex:1;border:3px dashed rgba(255,213,79,.75);border-radius:18px;background:radial-gradient(ellipse at 50% 50%,rgba(255,170,60,.28),rgba(0,0,0,.42) 72%);
     display:flex;align-items:center;justify-content:center;gap:22px;position:relative}
   #arena .vs{font-size:52px;font-weight:900;color:#ffd75e;text-shadow:0 4px 0 #7a2d05,0 0 22px rgba(255,170,40,.9)}
@@ -78,32 +90,52 @@
   #controls{width:238px;display:flex;flex-direction:column;gap:8px}
   #energyBox{background:rgba(12,5,1,.86);border:2px solid #4fc3f7;border-radius:16px;padding:7px 12px;text-align:center}
   #energyBox .lab{font-size:14px;font-weight:900;color:#b3e5fc;letter-spacing:1px}
-  #pips{font-size:29px;letter-spacing:3px;line-height:1.15;color:#29b6f6;text-shadow:0 0 10px #29b6f6}
-  #pips .off{color:#37474f;text-shadow:none}
+  #pips{font-size:23px;letter-spacing:1px;line-height:1.2;color:#29b6f6;text-shadow:0 0 10px #29b6f6;white-space:nowrap}
+  #pips .off{filter:grayscale(1) brightness(.4);opacity:.55;text-shadow:none}
   #endBtn{flex:1;border:3px solid #fff3c4;border-radius:16px;cursor:pointer;color:#4a1e00;
     background:linear-gradient(#ffe082,#ff8f00);font-size:25px;font-weight:900;box-shadow:0 5px 0 #8a4b00}
   #endBtn:hover{filter:brightness(1.08)} #endBtn:disabled{filter:grayscale(.8) brightness(.6);cursor:wait}
-  #hint{position:relative;z-index:4;text-align:center;font-size:15px;font-weight:800;color:#ffcf87;margin-top:3px;text-shadow:0 2px 3px #000}
-  .floater{position:absolute;z-index:30;font-size:52px;font-weight:900;color:#ff5252;text-shadow:0 4px 0 #000,0 0 18px rgba(255,60,40,.9);animation:floatup 1.05s forwards;pointer-events:none}
+  #hint{position:relative;z-index:4;text-align:center;font-size:14px;font-weight:800;color:#ffcf87;margin-top:2px;text-shadow:0 2px 3px #000}
+  .floater{position:absolute;z-index:30;font-size:44px;font-weight:900;color:#ff5252;text-shadow:0 4px 0 #000,0 0 18px rgba(255,60,40,.9);animation:floatup 1.05s forwards;pointer-events:none}
   .floater.heal{color:#69f0ae}.floater.shield{color:#4fc3f7}
+  .floater.frozen{animation:none;opacity:1;transform:translateY(-26px) scale(1.18) rotate(-4deg)}
+  #comboBanner{position:absolute;left:41%;top:304px;transform:translateX(-50%) rotate(-2deg) scale(0);z-index:40;
+    background:linear-gradient(90deg,#b71c1c,#ff6d00,#ffb300);color:#fff;font-size:47px;font-weight:900;letter-spacing:1px;
+    border:5px solid #fff8e1;border-radius:22px;padding:6px 38px;box-shadow:0 14px 34px #000c,0 0 44px rgba(255,110,0,.95);
+    text-shadow:0 4px 0 #6d1000;pointer-events:none;white-space:nowrap}
+  #comboBanner.show{animation:combopop 1.6s forwards}
+  #comboBanner.frozen{transform:translateX(-50%) rotate(-2deg) scale(1)}
+  @keyframes combopop{0%{transform:translateX(-50%) rotate(-2deg) scale(0)}14%{transform:translateX(-50%) rotate(-2deg) scale(1.13)}24%{transform:translateX(-50%) rotate(-2deg) scale(1)}82%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(-26px) rotate(-2deg) scale(1)}}
+  .confetti{position:absolute;top:-24px;width:13px;height:20px;z-index:25;border-radius:3px;animation:fall linear forwards;pointer-events:none}
+  @keyframes fall{to{transform:translateY(850px) rotate(720deg);opacity:.85}}
+  .pileChip{background:rgba(0,0,0,.62);border:2px solid #8d6e63;border-radius:12px;padding:4px 10px;font-weight:900;font-size:15px;text-align:center;line-height:1.25}
+  .pileChip b{color:#ffd75e;font-size:19px}
   @keyframes floatup{0%{transform:translateY(0) scale(.7);opacity:0}18%{opacity:1;transform:translateY(-14px) scale(1.15)}100%{transform:translateY(-84px) scale(1);opacity:0}}
   .shake{animation:shk .4s}@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-9px)}55%{transform:translateX(8px)}80%{transform:translateX(-4px)}}
   .overlay{position:absolute;inset:0;z-index:20;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;
-    background:radial-gradient(ellipse 900px 520px at 50% 38%,rgba(255,150,40,.34),rgba(10,4,1,.88) 74%)}
+    background:radial-gradient(ellipse 980px 560px at 50% 34%,rgba(94,42,8,.97),rgba(14,6,1,.985) 76%)}
   .overlay.show{display:flex}
-  .overlay h1{font-size:118px;font-weight:900;letter-spacing:2px;line-height:.95;color:#ffd75e;
+  .overlay h1{font-size:104px;font-weight:900;letter-spacing:2px;line-height:.92;color:#ffd75e;
     text-shadow:0 7px 0 #7a2d05,0 0 44px rgba(255,170,40,.95)}
   .overlay h1 span{color:#ff5a3c}
   .overlay .tag{font-size:27px;font-weight:900;color:#fff3d6;margin:8px 0 14px;text-shadow:0 3px 5px #000}
   .minirow{display:flex;gap:10px;margin-bottom:16px}
-  .howrow{display:flex;gap:14px;margin-bottom:18px}
-  .how{background:rgba(20,9,2,.9);border:2px solid #ffb340;border-radius:16px;padding:11px 18px;width:330px;font-size:17px;font-weight:800;line-height:1.35}
+  .vsRow{display:flex;align-items:center;gap:18px;margin:2px 0 10px}
+  .vsFighter{background:rgba(20,9,2,.92);border:2.5px solid #ffb340;border-radius:18px;padding:7px 22px;font-weight:900;font-size:21px}
+  .vsFighter .face{font-size:44px;vertical-align:-9px}
+  .vsFighter small{display:block;font-size:14px;color:#ffcf87}
+  .vsMid{font-size:46px;font-weight:900;color:#ff5a3c;text-shadow:0 4px 0 #5f0d0d,0 0 24px rgba(255,90,60,.9)}
+  .legendRow{display:flex;gap:9px;margin-bottom:12px;flex-wrap:wrap;justify-content:center}
+  .legend{border-radius:999px;padding:5px 15px;font-weight:900;font-size:16.5px;border:2.5px solid;background:rgba(0,0,0,.72)}
+  .legend.combo{border-color:#ffeb3b;color:#fff59d;background:linear-gradient(90deg,#7f1000,#b34700)}
+  .howrow{display:flex;gap:14px;margin-bottom:14px}
+  .how{background:rgba(20,9,2,.9);border:2px solid #ffb340;border-radius:16px;padding:9px 16px;width:330px;font-size:16px;font-weight:800;line-height:1.32}
   .how b{color:#ffd75e;font-size:20px;display:block}
   .bigbtn{border:4px solid #fff3c4;border-radius:999px;cursor:pointer;padding:15px 64px;color:#4a1e00;
     background:linear-gradient(#ffe082,#ff8f00);font-size:38px;font-weight:900;box-shadow:0 7px 0 #8a4b00,0 0 34px rgba(255,180,50,.8);letter-spacing:1px}
   .bigbtn:hover{transform:scale(1.045)}
-  .stats{display:flex;gap:14px;margin:16px 0 20px}
-  .stat{background:rgba(20,9,2,.92);border:2px solid #ffb340;border-radius:16px;padding:12px 24px;min-width:168px}
+  .stats{display:flex;gap:13px;margin:14px 0 18px;flex-wrap:wrap;justify-content:center;width:1080px}
+  .stat{background:rgba(20,9,2,.92);border:2px solid #ffb340;border-radius:16px;padding:11px 20px;min-width:238px}
   .stat .v{font-size:52px;font-weight:900;color:#ffd75e;line-height:1}
   .stat .k{font-size:15px;font-weight:900;color:#ffcf87;letter-spacing:1px}
   #winScr h1{color:#69f0ae;text-shadow:0 7px 0 #14532d,0 0 46px rgba(80,255,150,.9)}
@@ -117,12 +149,12 @@
   <header>
     <div class="logo">🌶️ DUEL <span>REMPAH</span></div>
     <div id="turnBanner">⭐ GILIRANMU — MAIN KARTU!</div>
-    <div class="roundChip">RONDE <b id="roundNum">1</b> · 🂠 <b id="deckNum">20</b></div>
+    <div class="roundChip">RONDE <b id="roundNum">1</b> · dek <b id="deckNum">19</b> · 🗑️ buang <b id="discardNum">0</b></div>
   </header>
 
   <section class="fighter" id="oppPanel">
-    <div class="avatar">👳</div>
-    <div><div class="fname">PAK BARA</div><div class="ftitle">Bandar Cabai Pasar Malam</div></div>
+    <div class="avatar">👳<span class="mood" id="oppMood">😎</span></div>
+    <div><div class="fname">PAK BARA</div><div class="ftitle">Bandar Cabai Pasar Malam</div><span class="intent" id="oppIntent">🎯 mengincar: —</span></div>
     <div class="hpwrap"><div class="hpbar"><div class="hpfill" id="oppHpFill" style="width:100%"></div></div></div>
     <div class="hpnum">❤️ <span id="oppHp">30</span><small>/30</small></div>
     <div class="chips" id="oppChips"></div>
@@ -146,18 +178,32 @@
   <div class="hand" id="myHand"></div>
 
   <section class="fighter" id="myPanel" style="margin-top:5px">
-    <div class="avatar">🧕</div>
-    <div><div class="fname">KAMU</div><div class="ftitle">Pedagang Rempah Nusantara</div></div>
+    <div class="avatar">🧕<span class="mood" id="myMood">😄</span></div>
+    <div><div class="fname">KAMU</div><div class="ftitle">Pedagang Rempah Nusantara</div><span class="intent" id="comboHint" style="background:#3e2723;border-color:#ffeb3b;color:#fff59d">🌶️+🫚 COMBO SAMBAL = +4 ⚔️</span></div>
     <div class="hpwrap"><div class="hpbar"><div class="hpfill" id="myHpFill" style="width:100%"></div></div></div>
     <div class="hpnum">❤️ <span id="myHp">30</span><small>/30</small></div>
     <div class="chips" id="myChips"></div>
   </section>
-  <div id="hint">🖱️ Klik kartu untuk main · tombol 1–6 pilih kartu · Enter = selesai giliran · R = duel baru · Kalahkan Pak Bara sampai ❤️ 0!</div>
+  <div id="hint">🖱️ Klik kartu untuk main · tombol 1–6 pilih kartu · Enter = selesai giliran · R = duel baru · 🌶️ Cabai + 🫚 Jahe di giliran sama = COMBO SAMBAL +4!</div>
+  <div id="comboBanner">🌶️ COMBO SAMBAL +4 🔥</div>
 
   <div class="overlay show" id="titleScr">
-    <h1>DUEL<br><span>REMPAH</span></h1>
+    <h1>DUEL <span>REMPAH</span></h1>
     <div class="tag">🌶️ Duel kartu pedagang rempah di pasar malam Nusantara 🧄</div>
+    <div class="vsRow">
+      <div class="vsFighter"><span class="face">🧕</span> KAMU ❤️ 30<small>Pedagang Rempah Nusantara</small></div>
+      <div class="vsMid">VS</div>
+      <div class="vsFighter"><span class="face">👳</span> PAK BARA ❤️ 30<small>Bandar Cabai · AI yang bisa dibaca geraknya</small></div>
+    </div>
     <div class="minirow" id="titleCards"></div>
+    <div class="legendRow">
+      <span class="legend combo">🌶️+🫚 COMBO SAMBAL +4 ⚔️</span>
+      <span class="legend" style="border-color:#ff5252;color:#ffcdd2">🔥 bakar 2/giliran</span>
+      <span class="legend" style="border-color:#ba68c8;color:#e1bee7">☠️ racun 3/giliran</span>
+      <span class="legend" style="border-color:#4fc3f7;color:#b3e5fc">🛡️ perisai</span>
+      <span class="legend" style="border-color:#69f0ae;color:#ccff90">💚 sembuh</span>
+      <span class="legend" style="border-color:#ffd54f;color:#ffe082">⚡ energi 3→6</span>
+    </div>
     <div class="howrow">
       <div class="how"><b>⚡ 1 · PAKAI ENERGI</b>Tiap kartu butuh energi. Energi penuh lagi tiap giliranmu.</div>
       <div class="how"><b>🔥 2 · SERANG &amp; BERTAHAN</b>Bakar, racun, perisai, sembuh — kombinasikan rempahmu!</div>
@@ -191,12 +237,15 @@ const CARDS = {
   kunyit:   {name:"Kunyit",      icon:"🟡", cost:1, dmg:0,  eff:"💚 Sembuh +6 ❤️",      heal:6,      bg:"linear-gradient(160deg,#ffee58,#f9a825 70%)"},
   jahe:     {name:"Jahe Merah",  icon:"🫚", cost:2, dmg:5,  eff:"💚 Sembuh +3 ❤️",      heal:3,      bg:"linear-gradient(160deg,#ffab91,#d84315 70%)"},
   cengkeh:  {name:"Cengkeh",     icon:"✴️", cost:3, dmg:10, eff:"💥 Hantaman terpedas!",               bg:"linear-gradient(160deg,#8d6e63,#4e2600 72%)"},
-  pala:     {name:"Pala",        icon:"🟤", cost:1, dmg:3,  eff:"🂠 Ambil 1 kartu",      draw:1,      bg:"linear-gradient(160deg,#bcaaa4,#6d4c41 72%)"},
+  pala:     {name:"Pala",        icon:"🟤", cost:1, dmg:3,  eff:"🎴 Ambil 1 kartu",      draw:1,      bg:"linear-gradient(160deg,#bcaaa4,#6d4c41 72%)"},
   serai:    {name:"Serai",       icon:"🌿", cost:1, dmg:0,  eff:"🛡️ Perisai +7",         shield:7,    bg:"linear-gradient(160deg,#9ccc65,#33691e 72%)"},
   lengkuas: {name:"Lengkuas",    icon:"🪵", cost:2, dmg:4,  eff:"🛡️ Perisai +5",         shield:5,    bg:"linear-gradient(160deg,#d7ccc8,#795548 72%)"},
   asam:     {name:"Asam Jawa",   icon:"🫘", cost:2, dmg:2,  eff:"☠️ Racun 3×2 giliran",  poison:3,    bg:"linear-gradient(160deg,#ba68c8,#6a1b9a 72%)"},
 };
 const KEYS = Object.keys(CARDS);
+const CARD_TYPE = {cabai:"🔥 API", kunyit:"💚 SEMBUH", jahe:"🫚 COMBO", cengkeh:"💥 LEDAK", pala:"🎴 AMBIL", serai:"🛡️ TAHAN", lengkuas:"🛡️ TAHAN", asam:"☠️ RACUN"};
+const COMBO_PAIR = ["cabai", "jahe"]; // Cabai Rawit + Jahe Merah in one turn = Combo Sambal +4
+const COMBO_BONUS = 4;
 const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 let seed = parseInt(params.get("seed") || "20261218", 10) || 1;
@@ -235,9 +284,9 @@ function newGame(){
   const deckA = shuffledDeck(), deckB = shuffledDeck();
   S = {
     round:1, turn:"me", over:false, busy:false, selected:-1,
-    me:  {hp:30, maxHp:30, shield:0, burn:0, poison:0, energy:3, maxEnergy:3, hand:deckA.splice(0,5), deck:deckA},
-    opp: {hp:30, maxHp:30, shield:0, burn:0, poison:0, energy:3, maxEnergy:3, hand:deckB.splice(0,5), deck:deckB},
-    played:0, dealt:0, log:[],
+    me:  {hp:30, maxHp:30, shield:0, burn:0, poison:0, energy:3, maxEnergy:3, hand:deckA.splice(0,5), deck:deckA, discard:0, playedThisTurn:[]},
+    opp: {hp:30, maxHp:30, shield:0, burn:0, poison:0, energy:3, maxEnergy:3, hand:deckB.splice(0,5), deck:deckB, discard:0, playedThisTurn:[]},
+    played:0, dealt:0, combos:0, finisher:null, log:[],
   };
   log("🌙 Pasar malam dibuka — duel dimulai!");
   log("⭐ <b>Giliranmu:</b> mainkan kartu rempah!");
@@ -247,18 +296,46 @@ function newGame(){
 function log(html){ S.log.unshift(html); S.log = S.log.slice(0,6); }
 function chips(p){
   let h = "";
-  if (p.shield) h += `<span class="chip blue">🛡️ ${p.shield}</span>`;
-  if (p.burn)   h += `<span class="chip red">🔥 bakar ${p.burn}</span>`;
-  if (p.poison) h += `<span class="chip" style="border-color:#ba68c8;color:#e1bee7">☠️ racun ${p.poison}</span>`;
+  if (p.shield) h += `<span class="chip blue">🛡️ perisai ${p.shield}</span>`;
+  if (p.burn)   h += `<span class="chip red">🔥 bakar -2 ×${p.burn} giliran</span>`;
+  if (p.poison) h += `<span class="chip" style="border-color:#ba68c8;color:#e1bee7">☠️ racun -3 ×${p.poison} giliran</span>`;
   if (!h) h = `<span class="chip green">✨ tanpa efek</span>`;
   return h;
+}
+function moodFor(p, isOpp){
+  if (p.hp <= 0) return "💀";
+  if (p.hp <= 9) return isOpp ? "😡" : "😱";
+  if (p.hp <= 18) return isOpp ? "😖" : "😬";
+  return isOpp ? "😎" : "😄";
+}
+// What Pak Bara is most likely to play next, so his move can be read and countered.
+function aiIntent(){
+  let best = null, bestScore = -1;
+  for (const k of S.opp.hand){
+    const c = CARDS[k];
+    let score = c.dmg*2 + (c.burn?5:0) + (c.poison?6:0) + (c.shield?c.shield*.7:0);
+    if (c.heal) score = S.opp.hp <= 14 ? c.heal*2.2 : c.heal*.4;
+    if (score > bestScore){ bestScore = score; best = k; }
+  }
+  if (!best) return "🎯 mengincar: —";
+  const c = CARDS[best];
+  const what = c.dmg ? `⚔️ ${c.dmg}` : (c.heal ? `💚 +${c.heal}` : `🛡️ +${c.shield}`);
+  return `🎯 mengincar: ${c.icon} ${c.name} ${what}`;
+}
+function comboReadyKey(p){
+  const played = p.playedThisTurn;
+  if (played.includes(COMBO_PAIR[0]) && !played.includes(COMBO_PAIR[1])) return COMBO_PAIR[1];
+  if (played.includes(COMBO_PAIR[1]) && !played.includes(COMBO_PAIR[0])) return COMBO_PAIR[0];
+  return null;
 }
 function cardHTML(key, size, idx){
   const c = CARDS[key];
   const cant = size==="big" && (S.turn!=="me" || S.busy || c.cost > S.me.energy);
   const sel = size==="big" && idx === S.selected;
-  return `<div class="card ${size}${cant?" cant":""}${sel?" selected":""}" data-idx="${idx}" style="background:${c.bg}" title="${c.name}: ${c.eff}">
-    <div class="cost">${c.cost}</div>
+  const combo = size==="big" && !cant && key === comboReadyKey(S.me);
+  return `<div class="card ${size} cost${c.cost}${cant?" cant":" playable"}${sel?" selected":""}${combo?" comboReady":""}" data-idx="${idx}" style="background:${c.bg}" title="${c.name}: ${c.eff}">
+    <div class="cost">${c.cost}</div><div class="ctype">${CARD_TYPE[key]}</div>
+    ${combo ? '<div class="comboTag">🌶️ COMBO +4!</div>' : ""}
     <div class="cname">${c.name}</div>
     <div class="cicon">${c.icon}</div>
     <div class="cdmg">${c.dmg ? "⚔️ "+c.dmg : (c.heal ? "💚 +"+c.heal : "🛡️ +"+c.shield)}</div>
@@ -269,10 +346,18 @@ function cardHTML(key, size, idx){
 function render(){
   $("roundNum").textContent = S.round;
   $("deckNum").textContent = S.me.deck.length;
+  $("discardNum").textContent = S.me.discard;
+  $("oppMood").textContent = moodFor(S.opp, true);
+  $("myMood").textContent = moodFor(S.me, false);
+  $("oppIntent").textContent = S.over ? "🎯 duel selesai" : aiIntent() + ` · dek ${S.opp.deck.length} · buang ${S.opp.discard}`;
+  const ready = comboReadyKey(S.me);
+  $("comboHint").textContent = ready
+    ? `🔥 MAIN ${CARDS[ready].icon} ${CARDS[ready].name.toUpperCase()} SEKARANG = COMBO +4!`
+    : "🌶️+🫚 COMBO SAMBAL = +4 ⚔️";
   for (const [p, hpId, fillId, chipsId] of [[S.opp,"oppHp","oppHpFill","oppChips"],[S.me,"myHp","myHpFill","myChips"]]){
     $(hpId).textContent = Math.max(0,p.hp);
     const f = $(fillId); f.style.width = Math.max(0,p.hp/p.maxHp*100)+"%";
-    f.className = "hpfill" + (p.hp <= 9 ? " low" : "");
+    f.className = "hpfill" + (p.hp <= 9 ? " low" : (p.hp <= 18 ? " mid" : ""));
     $(chipsId).innerHTML = chips(p);
   }
   $("oppHand").innerHTML = S.opp.hand.map((k,i)=>cardHTML(k,"small",i)).join("");
@@ -293,8 +378,8 @@ function floater(panelId, text, cls){
   const p = $(panelId).getBoundingClientRect(), st = $("stage").getBoundingClientRect();
   const d = document.createElement("div");
   d.className = "floater " + (cls||""); d.textContent = text;
-  d.style.left = (p.left - st.left + p.width*0.62) + "px";
-  d.style.top  = (p.top - st.top - 6) + "px";
+  d.style.left = (p.left - st.left + p.width*0.42) + "px";
+  d.style.top  = (p.top - st.top + 16) + "px";
   $("stage").appendChild(d); setTimeout(()=>d.remove(), 1100);
 }
 function hurt(target, amount){
@@ -311,6 +396,10 @@ function applyCard(who, idx){
   if (!c || c.cost > atk.energy) return false;
   atk.energy -= c.cost;
   atk.hand.splice(idx,1);
+  atk.discard++;
+  const isCombo = COMBO_PAIR.includes(key) && atk.playedThisTurn.includes(COMBO_PAIR.find(k=>k!==key));
+  atk.playedThisTurn.push(key);
+  if (who==="me") S.finisher = key;
   const whoName = who==="me" ? "⭐ <b>Kamu</b>" : "👳 <b>Pak Bara</b>";
   let parts = [];
   if (c.dmg){
@@ -329,7 +418,16 @@ function applyCard(who, idx){
     floater(who==="me"?"myPanel":"oppPanel", "+"+c.heal+" ❤️", "heal"); sfx.heal(); }
   if (c.shield){ atk.shield += c.shield; parts.push(`🛡️ +${c.shield}`);
     floater(who==="me"?"myPanel":"oppPanel", "🛡️ +"+c.shield, "shield"); sfx.shield(); }
-  if (c.draw && atk.deck.length){ atk.hand.push(atk.deck.pop()); parts.push("🂠 +1 kartu"); }
+  if (c.draw && atk.deck.length){ atk.hand.push(atk.deck.pop()); parts.push("🎴 +1 kartu"); }
+  if (isCombo){
+    const r = hurt(def, COMBO_BONUS);
+    if (who==="me"){ S.dealt += r.real; S.combos++; }
+    parts.push(`🌶️ COMBO SAMBAL +${COMBO_BONUS} ⚔️`);
+    floater(who==="me"?"oppPanel":"myPanel", "🌶️ -"+r.real+" ❤️");
+    const banner = $("comboBanner");
+    banner.classList.remove("show"); void banner.offsetWidth; banner.classList.add("show");
+    sfx.hit(); setTimeout(()=>sfx.win(), 120);
+  }
   if (who==="me") S.played++;
   log(`${whoName} main ${c.icon} <b>${c.name}</b> — ${parts.join(" · ")}`);
   $("lastCard").innerHTML = `<div class="big2">${c.icon} ${c.name} ${c.dmg?"⚔️ "+c.dmg:""}</div><div class="sub">${c.eff} · biaya ⚡${c.cost}</div>`;
@@ -352,6 +450,7 @@ function tickEffects(p, name){
 }
 function startTurn(who){
   const p = S[who];
+  p.playedThisTurn = [];
   p.maxEnergy = Math.min(6, 3 + Math.floor((S.round-1)/2));
   p.energy = p.maxEnergy;
   if (p.hand.length < 6 && p.deck.length) p.hand.push(p.deck.pop());
@@ -393,10 +492,27 @@ function aiStep(){
   else { S.busy = false; render(); }
 }
 function statsHTML(){
+  const fin = S.finisher ? CARDS[S.finisher] : null;
   return `<div class="stat"><div class="v">${S.round}</div><div class="k">RONDE</div></div>
           <div class="stat"><div class="v">${Math.max(0,S.me.hp)} ❤️</div><div class="k">SISA NYAWAMU</div></div>
           <div class="stat"><div class="v">${S.played}</div><div class="k">KARTU DIMAINKAN</div></div>
-          <div class="stat"><div class="v">${S.dealt}</div><div class="k">TOTAL SERANGAN</div></div>`;
+          <div class="stat"><div class="v">${S.dealt} ⚔️</div><div class="k">TOTAL SERANGAN</div></div>
+          <div class="stat"><div class="v">🌶️ ${S.combos}×</div><div class="k">COMBO SAMBAL</div></div>
+          <div class="stat"><div class="v" style="font-size:34px;padding-top:9px">${fin ? fin.icon+" "+fin.name : "—"}</div><div class="k">KARTU PENUTUP</div></div>`;
+}
+function confettiBurst(){
+  const colors = ["#ff5252","#ffd54f","#69f0ae","#4fc3f7","#ea80fc","#ff9800"];
+  for (let i=0;i<70;i++){
+    const d = document.createElement("div");
+    d.className = "confetti";
+    d.style.left = (rnd()*1260)+"px";
+    d.style.background = colors[i % colors.length];
+    d.style.animationDuration = (1.6 + rnd()*1.8)+"s";
+    d.style.animationDelay = (rnd()*.7)+"s";
+    d.style.transform = `rotate(${rnd()*360}deg)`;
+    $("stage").appendChild(d);
+    setTimeout(()=>d.remove(), 4600);
+  }
 }
 function checkEnd(){
   if (S.over) return;
@@ -408,6 +524,7 @@ function checkEnd(){
     setTimeout(()=>{
       $(won?"winStats":"loseStats").innerHTML = statsHTML();
       $(won?"winScr":"loseScr").classList.add("show");
+      if (won) confettiBurst();
       won ? sfx.win() : sfx.lose();
     }, 750);
   }
@@ -431,8 +548,8 @@ document.addEventListener("keydown", e=>{
 // Title screen shows all eight spices.
 $("titleCards").innerHTML = KEYS.map(k=>{
   const c = CARDS[k];
-  return `<div class="card small" style="background:${c.bg};width:128px;height:142px">
-    <div class="cost">${c.cost}</div><div class="cname">${c.name}</div>
+  return `<div class="card small cost${c.cost}" style="background:${c.bg};width:128px;height:142px">
+    <div class="cost">${c.cost}</div><div class="ctype">${CARD_TYPE[k]}</div><div class="cname">${c.name}</div>
     <div class="cicon">${c.icon}</div><div class="cdmg">${c.dmg?"⚔️ "+c.dmg:(c.heal?"💚 +"+c.heal:"🛡️ +"+c.shield)}</div></div>`;
 }).join("");
 
@@ -442,32 +559,36 @@ newGame();
 const shot = params.get("shot"), debug = params.get("debug");
 if (shot === "table" || debug){
   document.querySelectorAll(".overlay").forEach(o=>o.classList.remove("show"));
-  S.round = 4; S.played = 9; S.dealt = 23;
-  S.me.hp = 24; S.me.shield = 5; S.me.energy = 4; S.me.maxEnergy = 4;
-  S.me.hand = ["cabai","cengkeh","kunyit","serai","asam"];
-  S.opp.hp = 17; S.opp.shield = 3; S.opp.burn = 1; S.opp.energy = 2;
-  S.opp.hand = ["jahe","pala","lengkuas","cabai","kunyit"];
-  S.selected = 0;
+  S.round = 4; S.played = 7; S.dealt = 12; S.combos = 0;
+  S.me.hp = 21; S.me.shield = 5; S.me.energy = 6; S.me.maxEnergy = 6; S.me.discard = 5;
+  S.me.hand = ["cabai","jahe","cengkeh","kunyit","serai","asam"];
+  S.opp.hp = 28; S.opp.shield = 3; S.opp.poison = 2; S.opp.energy = 4; S.opp.discard = 6;
+  S.opp.hand = ["cengkeh","pala","lengkuas","cabai","kunyit"];
   S.log = [
-    "⭐ <b>Kamu</b> main 🌶️ <b>Cabai Rawit</b> — ⚔️ 7 · 🔥 terbakar!",
     "👳 <b>Pak Bara</b> main 🪵 <b>Lengkuas</b> — ⚔️ 4 · 🛡️ +5",
-    "🔥 <b>Pak Bara</b> terbakar <b>-2 ❤️</b>",
-    "⭐ <b>Kamu</b> main 🌿 <b>Serai</b> — 🛡️ +7",
-    "👳 <b>Pak Bara</b> main 🫚 <b>Jahe Merah</b> — ⚔️ 5 · 💚 +3 ❤️",
+    "⭐ <b>Kamu</b> main 🫘 <b>Asam Jawa</b> — ☠️ keracunan!",
     "🌙 Pasar malam makin ramai — ronde 4!",
   ];
-  $("lastCard").innerHTML = '<div class="big2">🌶️ Cabai Rawit ⚔️ 7</div><div class="sub">🔥 Bakar 2×2 giliran · biaya ⚡2</div>';
+  // Play the real combo through the real rules so the table shows its true result.
+  applyCard("me", 0); // Cabai Rawit: 7 dmg (3 blocked), burn
+  applyCard("me", 0); // Jahe Merah: 5 dmg + Combo Sambal +4, heal 3
+  S.selected = 3;     // Asam Jawa raised, Cengkeh now unaffordable at 2 energy
+  document.querySelectorAll(".floater").forEach((f,i,all)=>{ if (i < all.length-1) f.remove(); else f.classList.add("frozen"); });
+  const banner = $("comboBanner");
+  banner.classList.remove("show"); banner.classList.add("frozen");
   if (debug === "win"){ S.opp.hp = 4; S.opp.shield = 0; S.opp.burn = 0; }
   if (debug === "loss"){ S.me.hp = 3; S.me.shield = 0; S.opp.hand = ["cengkeh","cabai","jahe"]; }
   render();
 }
 if (shot === "win" || shot === "loss"){
   document.querySelectorAll(".overlay").forEach(o=>o.classList.remove("show"));
-  S.round = 6; S.played = 14; S.dealt = 41;
+  S.round = 6; S.played = 14; S.dealt = 41; S.combos = 3; S.finisher = "cengkeh";
   if (shot === "win"){ S.me.hp = 18; S.opp.hp = 0; S.over = true;
     S.log = ["🏆 <b>Pak Bara tumbang — KAMU MENANG!</b>","⭐ <b>Kamu</b> main ✴️ <b>Cengkeh</b> — ⚔️ 10"];
     $("winStats").innerHTML = statsHTML(); $("winScr").classList.add("show");
-  } else { S.me.hp = 0; S.opp.hp = 12; S.over = true;
+    confettiBurst();
+    document.querySelectorAll(".confetti").forEach((d,i)=>{ d.style.animationDelay="0s"; d.style.top=(40+(i*37)%560)+"px"; });
+  } else { S.me.hp = 0; S.opp.hp = 12; S.over = true; S.combos = 1; S.finisher = "cabai";
     S.log = ["💀 <b>Nyawamu habis — kamu kalah.</b>","👳 <b>Pak Bara</b> main 🌶️ <b>Cabai Rawit</b> — ⚔️ 7 · 🔥 terbakar!"];
     $("loseStats").innerHTML = statsHTML(); $("loseScr").classList.add("show");
   }

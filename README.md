@@ -19,7 +19,7 @@ cost, attack value, and effect in big readable numbers.
 | 🟡 Kunyit | 1 | 💚 heal +6 ❤️ |
 | 🫚 Jahe Merah | 2 | ⚔️ 5 + 💚 heal +3 ❤️ |
 | ✴️ Cengkeh | 3 | ⚔️ 10 — the spiciest hit |
-| 🟤 Pala | 1 | ⚔️ 3 + 🂠 draw 1 card |
+| 🟤 Pala | 1 | ⚔️ 3 + 🎴 draw 1 card |
 | 🌿 Serai | 1 | 🛡️ shield +7 |
 | 🪵 Lengkuas | 2 | ⚔️ 4 + 🛡️ shield +5 |
 | 🫘 Asam Jawa | 2 | ⚔️ 2 + ☠️ poison 3×2 turns |
@@ -29,10 +29,19 @@ cost, attack value, and effect in big readable numbers.
 - **Mouse:** click a card in your hand to play it; click **SELESAI** to end your turn.
 - **Keyboard:** `1`–`6` play a card, `Enter` ends the turn / starts, `R` restarts.
 - Energy refills every turn and grows from 3⚡ to 6⚡ as rounds pass; you draw a card each turn.
-- Shields absorb damage, burn and poison tick at the start of the victim's turn.
+- Shields absorb damage, burn and poison tick at the start of the victim's turn; status chips
+  show the tick damage and turns left on both portraits.
+- **🌶️ COMBO SAMBAL:** play Cabai Rawit and Jahe Merah in the same turn (either order) for
+  +4 bonus damage and a banner across the table. The partner card glows when the combo is live.
 - Pak Bara plays his own turn with a greedy AI (heals when hurt, finishes you when he can).
+  His portrait shows a mood face and a 🎯 intent chip naming the card he is most likely to
+  play next, so his move can be read and countered with a shield or a heal.
+- Card frames are tiered by cost (1⚡ silver, 2⚡ gold, 3⚡ purple glow) with a type tag
+  (API / SEMBUH / COMBO / LEDAK / AMBIL / TAHAN / RACUN); playable cards glow green,
+  unaffordable cards dim. Deck and discard counts for both sides stay on the table.
 - Win by dropping Pak Bara to ❤️ 0; lose if your ❤️ hits 0. Win/loss screens show round,
-  remaining HP, cards played, and total damage — then **MAIN LAGI**.
+  remaining HP, cards played, total damage, Combo Sambal count, and your finishing card —
+  then **MAIN LAGI**. Winning lands with a confetti burst.
 
 WebAudio sound effects (click, hit, heal, shield, win, lose) are synthesized in code — no
 external files, no network requests. The whole game is one static `game/index.html`.
