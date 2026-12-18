@@ -7,7 +7,7 @@
 Entry for the [make.fun "Make the best card game" bounty](https://make.fun/bounty/best-card-game-20261218-0000).
 
 **Duel Rempah** is an original card duel set in a Nusantara night market. You are a spice
-trader facing **Pak Bara**, the chili boss of the market. Both hands are face-up on the wooden
+trader fighting through **three bosses** — Pak Bara (❤️30), Bu Sari the healer (❤️36), and Raja Cabai (❤️44, +2 damage). Both hands are face-up on the wooden
 table, both life totals (❤️ 30) are giant and always visible, and every card shows its energy
 cost, attack value, and effect in big readable numbers.
 
@@ -39,9 +39,11 @@ cost, attack value, and effect in big readable numbers.
 - Card frames are tiered by cost (1⚡ silver, 2⚡ gold, 3⚡ purple glow) with a type tag
   (API / SEMBUH / COMBO / LEDAK / AMBIL / TAHAN / RACUN); playable cards glow green,
   unaffordable cards dim. Deck and discard counts for both sides stay on the table.
-- Win by dropping Pak Bara to ❤️ 0; lose if your ❤️ hits 0. Win/loss screens show round,
-  remaining HP, cards played, total damage, Combo Sambal count, and your finishing card —
-  then **MAIN LAGI**. Winning lands with a confetti burst.
+- **Boss ladder + draft:** beat a boss and draft **1 of 3 cards** (+2 copies into your deck),
+  heal to full, and face the next, stronger boss. Beat Raja Cabai to become night-market champion;
+  lose if your ❤️ hits 0. Win/loss screens show boss stage reached, remaining HP, cards played,
+  total damage, Combo Sambal count, and your finishing card. Bilingual ID/EN labels throughout
+  (energi/energy, perisai/shield, racun/poison, bakar/burn). Winning lands with confetti.
 
 WebAudio sound effects (click, hit, heal, shield, win, lose) are synthesized in code — no
 external files, no network requests. The whole game is one static `game/index.html`.

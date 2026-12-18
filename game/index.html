@@ -46,8 +46,8 @@
   .chip{background:#000a;border:2px solid #ffb340;color:#ffe082;border-radius:999px;padding:3px 11px;font-weight:900;font-size:16px}
   .chip.blue{border-color:#4fc3f7;color:#b3e5fc}.chip.red{border-color:#ff5252;color:#ffcdd2}.chip.green{border-color:#69f0ae;color:#ccff90}
   .hand{display:flex;justify-content:center;gap:12px;position:relative;z-index:4}
-  #oppHand{height:118px;margin-top:5px}
-  #myHand{height:230px;margin-top:2px;align-items:flex-end}
+  #oppHand{height:108px;margin-top:3px}
+  #myHand{height:242px;margin-top:0;align-items:flex-end}
   .card{position:relative;border-radius:16px;border:3px solid #fff8e1;color:#fff;overflow:hidden;flex:none;
     box-shadow:0 8px 16px rgba(0,0,0,.6),inset 0 0 0 3px rgba(0,0,0,.25);transition:transform .16s,box-shadow .16s;text-align:center}
   .card .cost{position:absolute;top:5px;left:5px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
@@ -57,8 +57,8 @@
   .card .cdmg{font-weight:900;text-shadow:0 3px 0 rgba(0,0,0,.65);line-height:1}
   .card .ceff{font-weight:800;background:rgba(0,0,0,.42);margin:5px 7px;border-radius:9px;padding:4px 3px;line-height:1.15}
   .card .ckey{position:absolute;bottom:4px;right:8px;font-size:12px;font-weight:900;background:#000a;border-radius:6px;padding:1px 6px}
-  .big{width:168px;height:228px;cursor:pointer}
-  .big .cname{font-size:20px;min-height:50px;padding-left:42px;padding-right:6px}.big .cicon{font-size:64px}.big .cdmg{font-size:44px}.big .ceff{font-size:15px;min-height:42px}
+  .big{width:182px;height:240px;cursor:pointer}
+  .big .cname{font-size:21px;min-height:48px;padding-left:42px;padding-right:6px}.big .cicon{font-size:66px}.big .cdmg{font-size:46px}.big .ceff{font-size:16.5px;min-height:30px;white-space:nowrap}
   .small{width:112px;height:116px;opacity:.96}
   .small .cost{width:30px;height:30px;font-size:19px}
   .small .cname{font-size:14px;padding-left:33px;padding-right:3px;min-height:36px}.small .cicon{font-size:38px}.small .cdmg{font-size:27px}.small .ceff{display:none}
@@ -76,7 +76,7 @@
   .big.cant .cost{background:radial-gradient(circle,#ffcdd2,#e53935);color:#fff}
   .played{animation:playpop .45s}
   @keyframes playpop{0%{transform:scale(.6) rotate(-7deg)}60%{transform:scale(1.14) rotate(2deg)}100%{transform:scale(1)}}
-  #center{position:relative;z-index:4;display:flex;gap:14px;margin:5px 16px 0;height:134px}
+  #center{position:relative;z-index:4;display:flex;gap:14px;margin:3px 16px 0;height:122px}
   #arena{flex:1;border:3px dashed rgba(255,213,79,.75);border-radius:18px;background:radial-gradient(ellipse at 50% 50%,rgba(255,170,60,.28),rgba(0,0,0,.42) 72%);
     display:flex;align-items:center;justify-content:center;gap:22px;position:relative}
   #arena .vs{font-size:52px;font-weight:900;color:#ffd75e;text-shadow:0 4px 0 #7a2d05,0 0 22px rgba(255,170,40,.9)}
@@ -99,9 +99,9 @@
   .floater{position:absolute;z-index:30;font-size:44px;font-weight:900;color:#ff5252;text-shadow:0 4px 0 #000,0 0 18px rgba(255,60,40,.9);animation:floatup 1.05s forwards;pointer-events:none}
   .floater.heal{color:#69f0ae}.floater.shield{color:#4fc3f7}
   .floater.frozen{animation:none;opacity:1;transform:translateY(-26px) scale(1.18) rotate(-4deg)}
-  #comboBanner{position:absolute;left:41%;top:304px;transform:translateX(-50%) rotate(-2deg) scale(0);z-index:40;
-    background:linear-gradient(90deg,#b71c1c,#ff6d00,#ffb300);color:#fff;font-size:47px;font-weight:900;letter-spacing:1px;
-    border:5px solid #fff8e1;border-radius:22px;padding:6px 38px;box-shadow:0 14px 34px #000c,0 0 44px rgba(255,110,0,.95);
+   #comboBanner{position:absolute;left:33%;top:338px;transform:translateX(-50%) rotate(-2deg) scale(0);z-index:40;
+    background:linear-gradient(90deg,#b71c1c,#ff6d00,#ffb300);color:#fff;font-size:30px;font-weight:900;letter-spacing:1px;
+    border:4px solid #fff8e1;border-radius:999px;padding:4px 24px;box-shadow:0 14px 34px #000c,0 0 44px rgba(255,110,0,.95);
     text-shadow:0 4px 0 #6d1000;pointer-events:none;white-space:nowrap}
   #comboBanner.show{animation:combopop 1.6s forwards}
   #comboBanner.frozen{transform:translateX(-50%) rotate(-2deg) scale(1)}
@@ -141,6 +141,12 @@
   #winScr h1{color:#69f0ae;text-shadow:0 7px 0 #14532d,0 0 46px rgba(80,255,150,.9)}
   #loseScr h1{color:#ff5252;text-shadow:0 7px 0 #5f0d0d,0 0 46px rgba(255,70,60,.9)}
   .trophy{font-size:104px;line-height:1;filter:drop-shadow(0 10px 14px rgba(0,0,0,.7))}
+  .draftRow{display:flex;gap:22px;margin:10px 0 8px}
+  .draftCard{cursor:pointer}.draftCard:hover{transform:translateY(-12px) scale(1.04)}
+  .bossRow{display:flex;gap:10px;align-items:center;margin:4px 0 8px}
+  .bossChip{background:rgba(20,9,2,.92);border:2.5px solid #ffb340;border-radius:14px;padding:5px 16px;font-weight:900;font-size:19px}
+  .bossChip small{display:block;font-size:13px;color:#ffcf87}
+  .bossChip.done{border-color:#69f0ae;color:#ccff90}.bossChip.now{border-color:#ffeb3b;box-shadow:0 0 18px rgba(255,220,60,.8)}
 </style>
 </head>
 <body>
@@ -149,14 +155,14 @@
   <header>
     <div class="logo">🌶️ DUEL <span>REMPAH</span></div>
     <div id="turnBanner">⭐ GILIRANMU — MAIN KARTU!</div>
-    <div class="roundChip">RONDE <b id="roundNum">1</b> · dek <b id="deckNum">19</b> · 🗑️ buang <b id="discardNum">0</b></div>
+    <div class="roundChip">🏟️ TAHAP/STAGE <b id="stageNum">1/3</b> · RONDE <b id="roundNum">1</b> · dek/deck <b id="deckNum">19</b> · 🗑️ <b id="discardNum">0</b></div>
   </header>
 
   <section class="fighter" id="oppPanel">
-    <div class="avatar">👳<span class="mood" id="oppMood">😎</span></div>
-    <div><div class="fname">PAK BARA</div><div class="ftitle">Bandar Cabai Pasar Malam</div><span class="intent" id="oppIntent">🎯 mengincar: —</span></div>
+    <div class="avatar"><span id="oppFace">👳</span><span class="mood" id="oppMood">😎</span></div>
+    <div><div class="fname" id="oppName">PAK BARA</div><div class="ftitle" id="oppTitle">Bandar Cabai Pasar Malam</div><span class="intent" id="oppIntent">🎯 mengincar: —</span></div>
     <div class="hpwrap"><div class="hpbar"><div class="hpfill" id="oppHpFill" style="width:100%"></div></div></div>
-    <div class="hpnum">❤️ <span id="oppHp">30</span><small>/30</small></div>
+    <div class="hpnum">❤️ <span id="oppHp">30</span><small id="oppHpMax">/30</small></div>
     <div class="chips" id="oppChips"></div>
   </section>
   <div class="hand" id="oppHand"></div>
@@ -168,10 +174,10 @@
       <div class="vs">VS</div>
       <div style="font-size:58px">🫚🧄</div>
     </div>
-    <div id="log"><h3>📜 CATATAN DUEL</h3><div id="logLines"></div></div>
+    <div id="log"><h3>📜 CATATAN / DUEL LOG</h3><div id="logLines"></div></div>
     <div id="controls">
-      <div id="energyBox"><div class="lab">⚡ ENERGI KAMU</div><div id="pips"></div></div>
-      <button id="endBtn">SELESAI ▶<br><span style="font-size:15px">giliran Pak Bara</span></button>
+      <div id="energyBox"><div class="lab">⚡ ENERGI / ENERGY</div><div id="pips"></div></div>
+      <button id="endBtn">SELESAI ▶<br><span style="font-size:15px">end turn · giliran lawan</span></button>
     </div>
   </div>
 
@@ -195,27 +201,41 @@
       <div class="vsMid">VS</div>
       <div class="vsFighter"><span class="face">👳</span> PAK BARA ❤️ 30<small>Bandar Cabai · AI yang bisa dibaca geraknya</small></div>
     </div>
+    <div class="bossRow">
+      <div class="bossChip now">1 👳 PAK BARA ❤️30<small>Bandar Cabai</small></div><div class="vsMid" style="font-size:30px">▶</div>
+      <div class="bossChip">2 👩‍🍳 BU SARI ❤️36<small>ahli sembuh · healer</small></div><div class="vsMid" style="font-size:30px">▶</div>
+      <div class="bossChip">3 👑 RAJA CABAI ❤️44<small>serangan +2 · +2 damage</small></div>
+      <div class="bossChip" style="border-color:#69f0ae">🎴 MENANG = DRAFT<small>pilih 1 dari 3 kartu · pick 1 of 3</small></div>
+    </div>
     <div class="minirow" id="titleCards"></div>
     <div class="legendRow">
       <span class="legend combo">🌶️+🫚 COMBO SAMBAL +4 ⚔️</span>
-      <span class="legend" style="border-color:#ff5252;color:#ffcdd2">🔥 bakar 2/giliran</span>
-      <span class="legend" style="border-color:#ba68c8;color:#e1bee7">☠️ racun 3/giliran</span>
-      <span class="legend" style="border-color:#4fc3f7;color:#b3e5fc">🛡️ perisai</span>
-      <span class="legend" style="border-color:#69f0ae;color:#ccff90">💚 sembuh</span>
-      <span class="legend" style="border-color:#ffd54f;color:#ffe082">⚡ energi 3→6</span>
+      <span class="legend" style="border-color:#ff5252;color:#ffcdd2">🔥 bakar/burn 2/turn</span>
+      <span class="legend" style="border-color:#ba68c8;color:#e1bee7">☠️ racun/poison 3/turn</span>
+      <span class="legend" style="border-color:#4fc3f7;color:#b3e5fc">🛡️ perisai/shield</span>
+      <span class="legend" style="border-color:#69f0ae;color:#ccff90">💚 sembuh/heal</span>
+      <span class="legend" style="border-color:#ffd54f;color:#ffe082">⚡ energi/energy 3→6</span>
     </div>
     <div class="howrow">
       <div class="how"><b>⚡ 1 · PAKAI ENERGI</b>Tiap kartu butuh energi. Energi penuh lagi tiap giliranmu.</div>
       <div class="how"><b>🔥 2 · SERANG &amp; BERTAHAN</b>Bakar, racun, perisai, sembuh — kombinasikan rempahmu!</div>
-      <div class="how"><b>🏆 3 · HABISKAN ❤️ LAWAN</b>Turunkan nyawa Pak Bara ke 0 sebelum nyawamu habis.</div>
+      <div class="how"><b>🏆 3 · KALAHKAN 3 BOS</b>Menang → draft 1 dari 3 kartu, lalu bos berikutnya lebih kuat!</div>
     </div>
-    <button class="bigbtn" id="startBtn">▶ MULAI DUEL</button>
+    <button class="bigbtn" id="startBtn">▶ MULAI · START</button>
+  </div>
+
+  <div class="overlay" id="draftScr">
+    <div class="trophy" style="font-size:72px">🏆🎴</div>
+    <h1 style="font-size:72px">MENANG! PILIH KARTU</h1>
+    <div class="tag" id="draftTag">Draft: pilih 1 dari 3 kartu untuk dekmu · pick 1 of 3 for your deck</div>
+    <div class="draftRow" id="draftRow"></div>
+    <div class="tag" style="font-size:21px" id="draftNext">Bos berikutnya menunggu…</div>
   </div>
 
   <div class="overlay" id="winScr">
     <div class="trophy">🏆👑🌶️</div>
     <h1>MENANG!</h1>
-    <div class="tag">Pak Bara menyerah — lapak rempah pasar malam jadi milikmu! 🎉</div>
+    <div class="tag" id="winTag">Raja Cabai tumbang — kamu juara pasar malam! 🎉</div>
     <div class="stats" id="winStats"></div>
     <button class="bigbtn" id="againBtn">↻ MAIN LAGI</button>
   </div>
@@ -223,7 +243,7 @@
   <div class="overlay" id="loseScr">
     <div class="trophy">💀🧺🌶️</div>
     <h1>KALAH!</h1>
-    <div class="tag">Nyawamu habis — Pak Bara masih raja cabai pasar malam…</div>
+    <div class="tag" id="loseTag">Nyawamu habis — bos masih menguasai pasar malam…</div>
     <div class="stats" id="loseStats"></div>
     <button class="bigbtn" id="retryBtn">↻ COBA LAGI</button>
   </div>
@@ -233,26 +253,33 @@
 "use strict";
 // ---------- Card catalogue: eight original spice cards ----------
 const CARDS = {
-  cabai:    {name:"Cabai Rawit", icon:"🌶️", cost:2, dmg:7,  eff:"🔥 Bakar 2×2 giliran", burn:2,      bg:"linear-gradient(160deg,#ff7043,#c62828 70%)"},
-  kunyit:   {name:"Kunyit",      icon:"🟡", cost:1, dmg:0,  eff:"💚 Sembuh +6 ❤️",      heal:6,      bg:"linear-gradient(160deg,#ffee58,#f9a825 70%)"},
-  jahe:     {name:"Jahe Merah",  icon:"🫚", cost:2, dmg:5,  eff:"💚 Sembuh +3 ❤️",      heal:3,      bg:"linear-gradient(160deg,#ffab91,#d84315 70%)"},
-  cengkeh:  {name:"Cengkeh",     icon:"✴️", cost:3, dmg:10, eff:"💥 Hantaman terpedas!",               bg:"linear-gradient(160deg,#8d6e63,#4e2600 72%)"},
-  pala:     {name:"Pala",        icon:"🟤", cost:1, dmg:3,  eff:"🎴 Ambil 1 kartu",      draw:1,      bg:"linear-gradient(160deg,#bcaaa4,#6d4c41 72%)"},
-  serai:    {name:"Serai",       icon:"🌿", cost:1, dmg:0,  eff:"🛡️ Perisai +7",         shield:7,    bg:"linear-gradient(160deg,#9ccc65,#33691e 72%)"},
-  lengkuas: {name:"Lengkuas",    icon:"🪵", cost:2, dmg:4,  eff:"🛡️ Perisai +5",         shield:5,    bg:"linear-gradient(160deg,#d7ccc8,#795548 72%)"},
-  asam:     {name:"Asam Jawa",   icon:"🫘", cost:2, dmg:2,  eff:"☠️ Racun 3×2 giliran",  poison:3,    bg:"linear-gradient(160deg,#ba68c8,#6a1b9a 72%)"},
+  cabai:    {name:"Cabai Rawit", icon:"🌶️", cost:2, dmg:7,  eff:"🔥 burn/bakar 2×2", burn:2,      bg:"linear-gradient(160deg,#ff7043,#c62828 70%)"},
+  kunyit:   {name:"Kunyit",      icon:"🟡", cost:1, dmg:0,  eff:"💚 heal/sembuh +6",      heal:6,      bg:"linear-gradient(160deg,#ffee58,#f9a825 70%)"},
+  jahe:     {name:"Jahe Merah",  icon:"🫚", cost:2, dmg:5,  eff:"💚 heal/sembuh +3",      heal:3,      bg:"linear-gradient(160deg,#ffab91,#d84315 70%)"},
+  cengkeh:  {name:"Cengkeh",     icon:"✴️", cost:3, dmg:10, eff:"💥 biggest hit!",               bg:"linear-gradient(160deg,#8d6e63,#4e2600 72%)"},
+  pala:     {name:"Pala",        icon:"🟤", cost:1, dmg:3,  eff:"🎴 draw/ambil 1",      draw:1,      bg:"linear-gradient(160deg,#bcaaa4,#6d4c41 72%)"},
+  serai:    {name:"Serai",       icon:"🌿", cost:1, dmg:0,  eff:"🛡️ shield +7",         shield:7,    bg:"linear-gradient(160deg,#9ccc65,#33691e 72%)"},
+  lengkuas: {name:"Lengkuas",    icon:"🪵", cost:2, dmg:4,  eff:"🛡️ shield +5",         shield:5,    bg:"linear-gradient(160deg,#d7ccc8,#795548 72%)"},
+  asam:     {name:"Asam Jawa",   icon:"🫘", cost:2, dmg:2,  eff:"☠️ poison/racun 3×2",  poison:3,    bg:"linear-gradient(160deg,#ba68c8,#6a1b9a 72%)"},
 };
 const KEYS = Object.keys(CARDS);
 const CARD_TYPE = {cabai:"🔥 API", kunyit:"💚 SEMBUH", jahe:"🫚 COMBO", cengkeh:"💥 LEDAK", pala:"🎴 AMBIL", serai:"🛡️ TAHAN", lengkuas:"🛡️ TAHAN", asam:"☠️ RACUN"};
 const COMBO_PAIR = ["cabai", "jahe"]; // Cabai Rawit + Jahe Merah in one turn = Combo Sambal +4
 const COMBO_BONUS = 4;
+const BOSSES = [
+  {name:"PAK BARA", face:"👳", title:"Bandar Cabai Pasar Malam", hp:30, dmgBonus:0, style:"seimbang"},
+  {name:"BU SARI", face:"👩‍🍳", title:"Ahli Sembuh · Healer Boss", hp:36, dmgBonus:0, style:"healer"},
+  {name:"RAJA CABAI", face:"👑", title:"Raja Cabai · +2 damage", hp:44, dmgBonus:2, style:"brutal"},
+];
+let bossIdx = 0, bonusCards = [], runStats = null;
 const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 let seed = parseInt(params.get("seed") || "20261218", 10) || 1;
 function rnd(){ seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; }
-function shuffledDeck(){
+function shuffledDeck(extra){
   const d = [];
   for (const k of KEYS) for (let i=0;i<3;i++) d.push(k);
+  if (extra) d.push(...extra);
   for (let i=d.length-1;i>0;i--){ const j=Math.floor(rnd()*(i+1)); [d[i],d[j]]=[d[j],d[i]]; }
   return d;
 }
@@ -281,14 +308,15 @@ const sfx = {
 // ---------- Game state ----------
 let S;
 function newGame(){
-  const deckA = shuffledDeck(), deckB = shuffledDeck();
+  const boss = BOSSES[bossIdx];
+  const deckA = shuffledDeck(bonusCards), deckB = shuffledDeck();
   S = {
     round:1, turn:"me", over:false, busy:false, selected:-1,
     me:  {hp:30, maxHp:30, shield:0, burn:0, poison:0, energy:3, maxEnergy:3, hand:deckA.splice(0,5), deck:deckA, discard:0, playedThisTurn:[]},
-    opp: {hp:30, maxHp:30, shield:0, burn:0, poison:0, energy:3, maxEnergy:3, hand:deckB.splice(0,5), deck:deckB, discard:0, playedThisTurn:[]},
+    opp: {hp:boss.hp, maxHp:boss.hp, shield:0, burn:0, poison:0, energy:3, maxEnergy:3, hand:deckB.splice(0,5), deck:deckB, discard:0, playedThisTurn:[]},
     played:0, dealt:0, combos:0, finisher:null, log:[],
   };
-  log("🌙 Pasar malam dibuka — duel dimulai!");
+  log(`🏟️ Tahap ${bossIdx+1}/3 — lawan <b>${boss.name}</b> ❤️${boss.hp}!`);
   log("⭐ <b>Giliranmu:</b> mainkan kartu rempah!");
   $("lastCard").innerHTML = '<div class="big2">Meja rempah siap!</div><div class="sub">Klik kartu di tanganmu untuk menyerang</div>';
   render();
@@ -296,10 +324,10 @@ function newGame(){
 function log(html){ S.log.unshift(html); S.log = S.log.slice(0,6); }
 function chips(p){
   let h = "";
-  if (p.shield) h += `<span class="chip blue">🛡️ perisai ${p.shield}</span>`;
-  if (p.burn)   h += `<span class="chip red">🔥 bakar -2 ×${p.burn} giliran</span>`;
-  if (p.poison) h += `<span class="chip" style="border-color:#ba68c8;color:#e1bee7">☠️ racun -3 ×${p.poison} giliran</span>`;
-  if (!h) h = `<span class="chip green">✨ tanpa efek</span>`;
+  if (p.shield) h += `<span class="chip blue">🛡️ shield/perisai ${p.shield}</span>`;
+  if (p.burn)   h += `<span class="chip red">🔥 burn/bakar -2 ×${p.burn}</span>`;
+  if (p.poison) h += `<span class="chip" style="border-color:#ba68c8;color:#e1bee7">☠️ poison/racun -3 ×${p.poison}</span>`;
+  if (!h) h = `<span class="chip green">✨ no status</span>`;
   return h;
 }
 function moodFor(p, isOpp){
@@ -319,7 +347,7 @@ function aiIntent(){
   }
   if (!best) return "🎯 mengincar: —";
   const c = CARDS[best];
-  const what = c.dmg ? `⚔️ ${c.dmg}` : (c.heal ? `💚 +${c.heal}` : `🛡️ +${c.shield}`);
+  const what = c.dmg ? `⚔️ ${c.dmg+BOSSES[bossIdx].dmgBonus}` : (c.heal ? `💚 +${c.heal}` : `🛡️ +${c.shield}`);
   return `🎯 mengincar: ${c.icon} ${c.name} ${what}`;
 }
 function comboReadyKey(p){
@@ -345,6 +373,10 @@ function cardHTML(key, size, idx){
 }
 function render(){
   $("roundNum").textContent = S.round;
+  $("stageNum").textContent = (bossIdx+1)+"/3";
+  const boss = BOSSES[bossIdx];
+  $("oppName").textContent = boss.name; $("oppTitle").textContent = boss.title;
+  $("oppFace").textContent = boss.face; $("oppHpMax").textContent = "/"+boss.hp;
   $("deckNum").textContent = S.me.deck.length;
   $("discardNum").textContent = S.me.discard;
   $("oppMood").textContent = moodFor(S.opp, true);
@@ -371,7 +403,7 @@ function render(){
   $("logLines").innerHTML = S.log.map(l=>`<div>${l}</div>`).join("");
   const banner = $("turnBanner");
   if (S.over) banner.textContent = S.opp.hp<=0 ? "🏆 KAMU MENANG!" : "💀 KAMU KALAH";
-  else banner.textContent = S.turn==="me" ? "⭐ GILIRANMU — MAIN KARTU!" : "🔥 GILIRAN PAK BARA…";
+  else banner.textContent = S.turn==="me" ? "⭐ GILIRANMU / YOUR TURN!" : `🔥 GILIRAN ${BOSSES[bossIdx].name}…`;
   $("endBtn").disabled = S.turn!=="me" || S.busy || S.over;
 }
 function floater(panelId, text, cls){
@@ -400,12 +432,13 @@ function applyCard(who, idx){
   const isCombo = COMBO_PAIR.includes(key) && atk.playedThisTurn.includes(COMBO_PAIR.find(k=>k!==key));
   atk.playedThisTurn.push(key);
   if (who==="me") S.finisher = key;
-  const whoName = who==="me" ? "⭐ <b>Kamu</b>" : "👳 <b>Pak Bara</b>";
+  const whoName = who==="me" ? "⭐ <b>Kamu</b>" : `${BOSSES[bossIdx].face} <b>${BOSSES[bossIdx].name}</b>`;
   let parts = [];
   if (c.dmg){
-    const r = hurt(def, c.dmg);
+    const dmgTotal = c.dmg + (who==="opp" ? BOSSES[bossIdx].dmgBonus : 0);
+    const r = hurt(def, dmgTotal);
     if (who==="me") S.dealt += r.real;
-    parts.push(`⚔️ ${c.dmg}${r.blocked?` (🛡️-${r.blocked})`:""}`);
+    parts.push(`⚔️ ${dmgTotal}${r.blocked?` (🛡️-${r.blocked})`:""}`);
     floater(who==="me"?"oppPanel":"myPanel", "-"+r.real+" ❤️");
     $(who==="me"?"oppPanel":"myPanel").classList.remove("shake");
     void $(who==="me"?"oppPanel":"myPanel").offsetWidth;
@@ -454,13 +487,13 @@ function startTurn(who){
   p.maxEnergy = Math.min(6, 3 + Math.floor((S.round-1)/2));
   p.energy = p.maxEnergy;
   if (p.hand.length < 6 && p.deck.length) p.hand.push(p.deck.pop());
-  tickEffects(p, who==="me" ? "<b>Kamu</b>" : "<b>Pak Bara</b>");
+  tickEffects(p, who==="me" ? "<b>Kamu</b>" : `<b>${BOSSES[bossIdx].name}</b>`);
   render(); checkEnd();
 }
 function endTurn(){
   if (S.over || S.busy || S.turn!=="me") return;
   S.selected = -1; S.turn = "opp"; S.busy = true;
-  log("👳 <b>Pak Bara</b> berpikir…");
+  log(`${BOSSES[bossIdx].face} <b>${BOSSES[bossIdx].name}</b> berpikir…`);
   render();
   setTimeout(()=>{
     if (S.over) return;
@@ -477,7 +510,8 @@ function aiStep(){
     const c = CARDS[k];
     if (c.cost > S.opp.energy) return;
     let score = c.dmg*2 + (c.burn?5:0) + (c.poison?6:0) + (c.shield?c.shield*.7:0) + (c.draw?3:0);
-    if (c.heal) score = S.opp.hp <= 14 ? c.heal*2.2 : c.heal*.4;
+    if (c.heal) score = S.opp.hp <= (BOSSES[bossIdx].style==="healer"?22:14) ? c.heal*2.4 : c.heal*.4;
+    if (BOSSES[bossIdx].style==="healer" && c.shield) score += 4;
     if (c.dmg >= S.me.hp + S.me.shield) score += 100;
     if (score > bestScore){ bestScore = score; best = i; }
   });
@@ -493,12 +527,12 @@ function aiStep(){
 }
 function statsHTML(){
   const fin = S.finisher ? CARDS[S.finisher] : null;
-  return `<div class="stat"><div class="v">${S.round}</div><div class="k">RONDE</div></div>
-          <div class="stat"><div class="v">${Math.max(0,S.me.hp)} ❤️</div><div class="k">SISA NYAWAMU</div></div>
-          <div class="stat"><div class="v">${S.played}</div><div class="k">KARTU DIMAINKAN</div></div>
-          <div class="stat"><div class="v">${S.dealt} ⚔️</div><div class="k">TOTAL SERANGAN</div></div>
+  return `<div class="stat"><div class="v">${bossIdx+1}/3</div><div class="k">TAHAP BOS / STAGE · RONDE ${S.round}</div></div>
+          <div class="stat"><div class="v">${Math.max(0,S.me.hp)} ❤️</div><div class="k">SISA NYAWA / HP LEFT</div></div>
+          <div class="stat"><div class="v">${S.played}</div><div class="k">KARTU / CARDS PLAYED</div></div>
+          <div class="stat"><div class="v">${S.dealt} ⚔️</div><div class="k">SERANGAN / DAMAGE</div></div>
           <div class="stat"><div class="v">🌶️ ${S.combos}×</div><div class="k">COMBO SAMBAL</div></div>
-          <div class="stat"><div class="v" style="font-size:34px;padding-top:9px">${fin ? fin.icon+" "+fin.name : "—"}</div><div class="k">KARTU PENUTUP</div></div>`;
+          <div class="stat"><div class="v" style="font-size:34px;padding-top:9px">${fin ? fin.icon+" "+fin.name : "—"}</div><div class="k">KARTU PENUTUP / FINISHER</div></div>`;
 }
 function confettiBurst(){
   const colors = ["#ff5252","#ffd54f","#69f0ae","#4fc3f7","#ea80fc","#ff9800"];
@@ -519,17 +553,42 @@ function checkEnd(){
   if (S.opp.hp <= 0 || S.me.hp <= 0){
     S.over = true; S.busy = false;
     const won = S.opp.hp <= 0;
-    log(won ? "🏆 <b>Pak Bara tumbang — KAMU MENANG!</b>" : "💀 <b>Nyawamu habis — kamu kalah.</b>");
+    log(won ? `🏆 <b>${BOSSES[bossIdx].name} tumbang — KAMU MENANG!</b>` : "💀 <b>Nyawamu habis — kamu kalah.</b>");
     render();
     setTimeout(()=>{
+      if (won && bossIdx < 2){ showDraft(); confettiBurst(); sfx.win(); return; }
       $(won?"winStats":"loseStats").innerHTML = statsHTML();
+      if (!won) $("loseTag").textContent = `Kalah di tahap ${bossIdx+1}/3 lawan ${BOSSES[bossIdx].name} — coba lagi, sayang!`;
       $(won?"winScr":"loseScr").classList.add("show");
       if (won) confettiBurst();
       won ? sfx.win() : sfx.lose();
     }, 750);
   }
 }
+function showDraft(){
+  const pool = [...KEYS];
+  const picks = [];
+  while (picks.length < 3){ const k = pool.splice(Math.floor(rnd()*pool.length),1)[0]; picks.push(k); }
+  $("draftTag").textContent = `${BOSSES[bossIdx].name} kalah! Draft: pilih 1 dari 3 kartu (+2 salinan) · pick 1 of 3 (+2 copies)`;
+  $("draftNext").textContent = `▶ Bos berikutnya: ${BOSSES[bossIdx+1].face} ${BOSSES[bossIdx+1].name} ❤️${BOSSES[bossIdx+1].hp} · nyawamu pulih penuh`;
+  $("draftRow").innerHTML = picks.map(k=>{
+    const c = CARDS[k];
+    return `<div class="card big cost${c.cost} draftCard" data-draft="${k}" style="background:${c.bg}">
+      <div class="cost">${c.cost}</div><div class="ctype">${CARD_TYPE[k]}</div>
+      <div class="cname">${c.name}</div><div class="cicon">${c.icon}</div>
+      <div class="cdmg">${c.dmg?"⚔️ "+c.dmg:(c.heal?"💚 +"+c.heal:"🛡️ +"+c.shield)}</div>
+      <div class="ceff">${c.eff}</div></div>`;
+  }).join("");
+  document.querySelectorAll("[data-draft]").forEach(el=>el.addEventListener("click",()=>{
+    bonusCards.push(el.dataset.draft, el.dataset.draft);
+    bossIdx++;
+    document.querySelectorAll(".overlay").forEach(o=>o.classList.remove("show"));
+    sfx.heal(); newGame();
+  }));
+  $("draftScr").classList.add("show");
+}
 function startDuel(){
+  bossIdx = 0; bonusCards = [];
   document.querySelectorAll(".overlay").forEach(o=>o.classList.remove("show"));
   sfx.click(); newGame();
 }
@@ -558,16 +617,17 @@ newGame();
 // ---- Deterministic states for screenshots / playtests (real game render, real rules) ----
 const shot = params.get("shot"), debug = params.get("debug");
 if (shot === "table" || debug){
+  bossIdx = 1; bonusCards = ["cengkeh","cengkeh"];
   document.querySelectorAll(".overlay").forEach(o=>o.classList.remove("show"));
   S.round = 4; S.played = 7; S.dealt = 12; S.combos = 0;
   S.me.hp = 21; S.me.shield = 5; S.me.energy = 6; S.me.maxEnergy = 6; S.me.discard = 5;
   S.me.hand = ["cabai","jahe","cengkeh","kunyit","serai","asam"];
-  S.opp.hp = 28; S.opp.shield = 3; S.opp.poison = 2; S.opp.energy = 4; S.opp.discard = 6;
+  S.opp.hp = 30; S.opp.maxHp = 36; S.opp.shield = 3; S.opp.poison = 2; S.opp.energy = 4; S.opp.discard = 6;
   S.opp.hand = ["cengkeh","pala","lengkuas","cabai","kunyit"];
   S.log = [
-    "👳 <b>Pak Bara</b> main 🪵 <b>Lengkuas</b> — ⚔️ 4 · 🛡️ +5",
+    "👩‍🍳 <b>Bu Sari</b> main 🪵 <b>Lengkuas</b> — ⚔️ 4 · 🛡️ +5",
     "⭐ <b>Kamu</b> main 🫘 <b>Asam Jawa</b> — ☠️ keracunan!",
-    "🌙 Pasar malam makin ramai — ronde 4!",
+    "🎴 Draft: +2 ✴️ Cengkeh masuk dekmu!",
   ];
   // Play the real combo through the real rules so the table shows its true result.
   applyCard("me", 0); // Cabai Rawit: 7 dmg (3 blocked), burn
@@ -576,26 +636,29 @@ if (shot === "table" || debug){
   document.querySelectorAll(".floater").forEach((f,i,all)=>{ if (i < all.length-1) f.remove(); else f.classList.add("frozen"); });
   const banner = $("comboBanner");
   banner.classList.remove("show"); banner.classList.add("frozen");
-  if (debug === "win"){ S.opp.hp = 4; S.opp.shield = 0; S.opp.burn = 0; }
+  if (debug === "win"){ S.opp.hp = 4; S.opp.shield = 0; S.opp.burn = 0; S.me.energy = 6; S.me.hand[0] = "cabai"; }
   if (debug === "loss"){ S.me.hp = 3; S.me.shield = 0; S.opp.hand = ["cengkeh","cabai","jahe"]; }
   render();
 }
-if (shot === "win" || shot === "loss"){
+if (shot === "win"){
+  bossIdx = 0; S.round = 6; S.played = 14; S.dealt = 41; S.combos = 3; S.finisher = "cengkeh";
+  S.me.hp = 18; S.opp.hp = 0; S.over = true;
+  document.querySelectorAll(".overlay").forEach(o=>o.classList.remove("show"));
+  render(); showDraft(); confettiBurst();
+  document.querySelectorAll(".confetti").forEach((d,i)=>{ d.style.animationDelay="0s"; d.style.top=(30+(i*37)%520)+"px"; });
+}
+if (shot === "loss"){
   document.querySelectorAll(".overlay").forEach(o=>o.classList.remove("show"));
   S.round = 6; S.played = 14; S.dealt = 41; S.combos = 3; S.finisher = "cengkeh";
-  if (shot === "win"){ S.me.hp = 18; S.opp.hp = 0; S.over = true;
-    S.log = ["🏆 <b>Pak Bara tumbang — KAMU MENANG!</b>","⭐ <b>Kamu</b> main ✴️ <b>Cengkeh</b> — ⚔️ 10"];
-    $("winStats").innerHTML = statsHTML(); $("winScr").classList.add("show");
-    confettiBurst();
-    document.querySelectorAll(".confetti").forEach((d,i)=>{ d.style.animationDelay="0s"; d.style.top=(40+(i*37)%560)+"px"; });
-  } else { S.me.hp = 0; S.opp.hp = 12; S.over = true; S.combos = 1; S.finisher = "cabai";
-    S.log = ["💀 <b>Nyawamu habis — kamu kalah.</b>","👳 <b>Pak Bara</b> main 🌶️ <b>Cabai Rawit</b> — ⚔️ 7 · 🔥 terbakar!"];
+  { bossIdx = 2; S.me.hp = 0; S.opp.hp = 12; S.over = true; S.combos = 1; S.finisher = "cabai";
+    S.log = ["💀 <b>Nyawamu habis — kamu kalah.</b>","👑 <b>Raja Cabai</b> main 🌶️ <b>Cabai Rawit</b> — ⚔️ 9 · 🔥 terbakar!"];
+    $("loseTag").textContent = "Kalah di tahap 3/3 lawan RAJA CABAI — selangkah lagi jadi juara!";
     $("loseStats").innerHTML = statsHTML(); $("loseScr").classList.add("show");
   }
   render();
-  $(shot==="win"?"winScr":"loseScr").classList.add("show");
+  $("loseScr").classList.add("show");
 }
-window.__duel = {state:()=>S, playCard, endTurn, startDuel};
+window.__duel = {state:()=>S, playCard, endTurn, startDuel, boss:()=>bossIdx, bonus:()=>bonusCards};
 </script>
 </body>
 </html>
